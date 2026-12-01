@@ -1,0 +1,74 @@
+{
+ "generated_at": "2026-12-01T20:40:27.447583+09:00",
+ "years": 10,
+ "mode": "increment",
+ "total_archived": 1201,
+ "new_count": 4,
+ "new_items": [
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報Vol.1532（「介護保険制度における利用者負担等の事務処理の取扱いについて」の一部改正について）",
+   "org": "厚生労働省老健局介護保険計画課長通知",
+   "doc_no": "1532",
+   "date": "2026-07-31",
+   "url": "https://www.mhlw.go.jp/content/001774418.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001774418.pdf",
+   "tags": [
+    "制度改正"
+   ],
+   "id": "a330eb55a3896d38",
+   "alt_urls": [
+    "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/0803092128989/ksvol.1532.pdf"
+   ],
+   "first_seen": "2026-12-01T20:40:27.447583+09:00"
+  },
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報vol.1555（「令和９年４月貸与分から適用予定の福祉用具の貸与価格の上限及び全国平均貸与価格の公表について（暫定版）」）",
+   "org": "厚生労働省老健局高齢者支援課事務連絡",
+   "doc_no": "1555",
+   "date": "2026-12-01",
+   "url": "https://www.mhlw.go.jp/content/001775189.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001775189.pdf",
+   "tags": [
+    "福祉用具/住宅改修"
+   ],
+   "id": "c2bab0f41e537d4c",
+   "alt_urls": [],
+   "first_seen": "2026-12-01T20:40:27.447583+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "介護給付費等実態統計月報（令和８（2026）年７月審査分）",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-10-30",
+   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/07.html",
+   "pdf": null,
+   "tags": [
+    "给付费/统计"
+   ],
+   "id": "c4afa99d1b948e31",
+   "first_seen": "2026-12-01T20:40:27.447583+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "令和８年度地域介護・福祉空間整備等施設整備交付金（一次協議分）の内示について（追加内示）",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-10-30",
+   "url": "https://www.mhlw.go.jp/stf/hard2026-10_00001.html",
+   "pdf": null,
+   "tags": [
+    "预算/税制"
+   ],
+   "id": "c2aed0417e3a9e78",
+   "first_seen": "2026-12-01T20:40:27.447583+09:00"
+  }
+ ],
+ "errors": []
+}
