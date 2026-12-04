@@ -1,9 +1,61 @@
 {
- "generated_at": "2026-12-04T07:03:07.937520+09:00",
+ "generated_at": "2026-12-04T20:29:41.762535+09:00",
  "years": 10,
  "mode": "increment",
- "total_archived": 1202,
- "new_count": 0,
- "new_items": [],
+ "total_archived": 1205,
+ "new_count": 3,
+ "new_items": [
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報vol.1556（「介護現場における生産性向上推進フォーラム」のご案内と周知のお願い）",
+   "org": "厚生労働省老健局高齢者支援課事務連絡",
+   "doc_no": "1556",
+   "date": "2026-12-04",
+   "url": "https://www.mhlw.go.jp/content/001776358.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001776358.pdf",
+   "tags": [],
+   "id": "993c7e135c11295e",
+   "alt_urls": [],
+   "first_seen": "2026-12-04T20:29:41.762535+09:00",
+   "title_zh": "介护保险最新信息Vol.1556（关于“介护现场生产力提升推进论坛”的说明与宣传请求）",
+   "summary_zh": "厚生劳动省向各都道府县等通知举办介护现场生产力提升推进论坛，并要求向相关机构宣传，主要面向介护服务提供者。",
+   "importance": 2
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内） NEW",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-12-04",
+   "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
+   "pdf": null,
+   "tags": [],
+   "id": "6fca11dfd779e79a",
+   "first_seen": "2026-12-04T20:29:41.762535+09:00",
+   "title_zh": "将举办“第1次促进老年人活跃参与及年龄区分等相关项目组”会议（会议通知） NEW",
+   "summary_zh": "厚生劳动省召开首次项目组会议，讨论促进老年人活跃参与社会及重新审视年龄区分等相关议题，面向政策制定相关方。",
+   "importance": 2
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "「第15回 健康寿命をのばそう！アワード（介護予防・高齢者生活支援分野）」の表彰式を行います",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-11-19",
+   "url": "https://www.mhlw.go.jp/stf/newpage_77302.html",
+   "pdf": null,
+   "tags": [
+    "地域支援事業"
+   ],
+   "id": "304328fca222fabf",
+   "first_seen": "2026-12-04T20:29:41.762535+09:00",
+   "title_zh": "第15届「延长健康寿命吧！大奖」（介护预防・高龄者生活支援领域）颁奖仪式将举行",
+   "summary_zh": "厚生劳动省为在介护预防和高龄者生活支援领域表现突出的团体举办第15届表彰仪式，属于宣传表彰活动，不涉及制度或要件变更。",
+   "importance": 1
+  }
+ ],
  "errors": []
 }

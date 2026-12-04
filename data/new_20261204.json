@@ -1,9 +1,52 @@
 {
- "generated_at": "2026-12-04T07:03:07.937520+09:00",
+ "generated_at": "2026-12-04T20:29:41.762535+09:00",
  "years": 10,
  "mode": "increment",
- "total_archived": 1202,
- "new_count": 0,
- "new_items": [],
+ "total_archived": 1205,
+ "new_count": 3,
+ "new_items": [
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報vol.1556（「介護現場における生産性向上推進フォーラム」のご案内と周知のお願い）",
+   "org": "厚生労働省老健局高齢者支援課事務連絡",
+   "doc_no": "1556",
+   "date": "2026-12-04",
+   "url": "https://www.mhlw.go.jp/content/001776358.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001776358.pdf",
+   "tags": [],
+   "id": "993c7e135c11295e",
+   "alt_urls": [],
+   "first_seen": "2026-12-04T20:29:41.762535+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内） NEW",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-12-04",
+   "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
+   "pdf": null,
+   "tags": [],
+   "id": "6fca11dfd779e79a",
+   "first_seen": "2026-12-04T20:29:41.762535+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "「第15回 健康寿命をのばそう！アワード（介護予防・高齢者生活支援分野）」の表彰式を行います",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-11-19",
+   "url": "https://www.mhlw.go.jp/stf/newpage_77302.html",
+   "pdf": null,
+   "tags": [
+    "地域支援事業"
+   ],
+   "id": "304328fca222fabf",
+   "first_seen": "2026-12-04T20:29:41.762535+09:00"
+  }
+ ],
  "errors": []
 }
