@@ -1,29 +1,27 @@
 {
- "generated_at": "2026-12-07T13:08:15.448202+09:00",
+ "generated_at": "2026-12-08T17:06:04.985487+09:00",
  "years": 10,
  "mode": "increment",
- "total_archived": 1207,
+ "total_archived": 1208,
  "new_count": 1,
  "new_items": [
   {
-   "source": "WAM.NET 介護保険最新情報",
-   "source_id": "wam_ksvol",
-   "title": "介護保険最新情報Vol.1558 「介護職員等処遇改善加算に関するＱ＆Ａ（第２版）」について",
-   "org": null,
-   "doc_no": "1558",
-   "date": "2026-12-04",
-   "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1207100342499/ksvol.1558.pdf",
-   "pdf": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1207100342499/ksvol.1558.pdf",
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "介護給付費等実態統計月報（令和８（2026）年８月審査分） NEW",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-12-08",
+   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/08.html",
+   "pdf": null,
    "tags": [
-    "介護報酬",
-    "介護人材"
+    "给付费/统计"
    ],
-   "id": "72598414e77cab0a",
-   "alt_urls": [],
-   "first_seen": "2026-12-07T13:08:15.448202+09:00",
-   "title_zh": "介护保险最新情报Vol.1558 关于《介护职员等待遇改善加算相关问答（第2版）》",
-   "summary_zh": "发布介护职员等待遇改善加算问答第2版，明确加算申报、计算及要件解释，供介护服务提供机构参照执行。",
-   "importance": 4
+   "id": "357211b8bdc53382",
+   "first_seen": "2026-12-08T17:06:04.985487+09:00",
+   "title_zh": "介护给付费等实际统计月报（令和8（2026）年8月审查部分） NEW",
+   "summary_zh": "汇总2026年8月审查的介护保险给付费用等实际数据，用于掌握介护服务使用和费用支出动向，供政策制定与制度评估参考。",
+   "importance": 3
   }
  ],
  "errors": []

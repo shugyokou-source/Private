@@ -1,5 +1,20 @@
 [
  {
+  "source": "厚生労働省 報道発表資料",
+  "source_id": "mhlw_houdou",
+  "title": "介護給付費等実態統計月報（令和８（2026）年８月審査分） NEW",
+  "org": "厚生労働省",
+  "doc_no": null,
+  "date": "2026-12-08",
+  "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/08.html",
+  "pdf": null,
+  "tags": [
+   "给付费/统计"
+  ],
+  "id": "357211b8bdc53382",
+  "first_seen": "2026-12-08T17:06:04.985487+09:00"
+ },
+ {
   "source": "WAM.NET 介護保険最新情報",
   "source_id": "wam_ksvol",
   "title": "介護保険最新情報Vol.1558 「介護職員等処遇改善加算に関するＱ＆Ａ（第２版）」について",
