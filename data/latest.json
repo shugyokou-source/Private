@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-11T20:58:32.111459+09:00",
+ "generated_at": "2026-12-12T21:15:58.200234+09:00",
  "years": 10,
  "mode": "increment",
- "total_archived": 1208,
- "new_count": 0,
- "new_items": [],
+ "total_archived": 1209,
+ "new_count": 1,
+ "new_items": [
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "第36回 健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループの開催案内",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-11-26",
+   "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00106.html",
+   "pdf": null,
+   "tags": [],
+   "id": "50fc20d0015ac4f8",
+   "first_seen": "2026-12-12T21:15:58.200234+09:00",
+   "title_zh": "第36次 健康・医疗・介护信息利活用研讨会 医疗等信息利活用工作组会议召开通知",
+   "summary_zh": "厚生劳动省公布第36次医疗等信息利活用工作组会议的召开安排，该工作组研讨健康、医疗、介护信息的共享与利用方式，会议面向相关委员及公众。",
+   "importance": 1
+  }
+ ],
  "errors": []
 }
