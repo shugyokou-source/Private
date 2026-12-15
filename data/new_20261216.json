@@ -1,0 +1,85 @@
+{
+ "generated_at": "2026-12-16T01:37:17.215006+09:00",
+ "years": 10,
+ "mode": "increment",
+ "total_archived": 1214,
+ "new_count": 5,
+ "new_items": [
+  {
+   "source": "WAM.NET 介護保険最新情報",
+   "source_id": "wam_ksvol",
+   "title": "介護保険最新情報Vol.1559 「通信機能を備えた福祉用具の取扱いに関する Q&amp;A について」及び「通信機能を備えた福祉用具の効果の実態把握に係る報告書の活用について」",
+   "org": null,
+   "doc_no": "1559",
+   "date": "2026-12-14",
+   "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf",
+   "pdf": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf",
+   "tags": [
+    "福祉用具/住宅改修",
+    "给付费/统计",
+    "监督/事故"
+   ],
+   "id": "9b49220ad9efb6f5",
+   "alt_urls": [],
+   "first_seen": "2026-12-16T01:37:17.215006+09:00"
+  },
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報vol.1560（「指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案等に係るパブリックコメントの開始についての送付について」）",
+   "org": "厚生労働省老健局老人保健課事務連絡",
+   "doc_no": "1560",
+   "date": "2026-12-15",
+   "url": "https://www.mhlw.go.jp/content/001780334.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001780334.pdf",
+   "tags": [
+    "制度改正"
+   ],
+   "id": "7017079f01a5869c",
+   "alt_urls": [],
+   "first_seen": "2026-12-16T01:37:17.215006+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "第７回 健康・医療・介護情報利活用検討会 医療等情報の二次利用に関するワーキンググループの開催案内 NEW",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-12-14",
+   "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00108.html",
+   "pdf": null,
+   "tags": [],
+   "id": "321a73c29642b84b",
+   "first_seen": "2026-12-16T01:37:17.215006+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "「認知症バリアフリー情報交換会・交流会」を開催します（開催案内）",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-11-26",
+   "url": "https://www.mhlw.go.jp/stf/newpage_241219_00014.html",
+   "pdf": null,
+   "tags": [
+    "認知症"
+   ],
+   "id": "f28e39f520914461",
+   "first_seen": "2026-12-16T01:37:17.215006+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "令和８年度地域医療介護総合確保基金（介護分）の内示（２回目）について",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-11-25",
+   "url": "https://www.mhlw.go.jp/stf/houdou/R8_2_00001.html",
+   "pdf": null,
+   "tags": [],
+   "id": "8a2a0046ff239471",
+   "first_seen": "2026-12-16T01:37:17.215006+09:00"
+  }
+ ],
+ "errors": []
+}
