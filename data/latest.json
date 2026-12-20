@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-19T10:57:57.242240+09:00",
+ "generated_at": "2026-12-20T10:46:22.996062+09:00",
  "years": 10,
  "mode": "increment",
  "total_archived": 1215,
- "new_count": 1,
- "new_items": [
+ "new_count": 0,
+ "new_items": [],
+ "errors": [
   {
-   "source": "厚生労働省 報道発表資料",
-   "source_id": "mhlw_houdou",
-   "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について NEW",
-   "org": "厚生労働省",
-   "doc_no": null,
-   "date": "2026-12-18",
-   "url": "https://www.mhlw.go.jp/stf/newpage_78152.html",
-   "pdf": null,
-   "tags": [
-    "信息化/DX"
-   ],
-   "id": "2c594f3df331b4e1",
-   "first_seen": "2026-12-19T10:57:57.242240+09:00",
-   "title_zh": "关于介护服务信息公开系统及电子请求受理系统遭受非法访问事件的通知 NEW",
-   "summary_zh": "厚生劳动省通报介护服务信息公开系统与电子请求受理系统发生非法访问事件，要求相关运营方及使用者关注系统安全与数据保护。",
-   "importance": 4
+   "source": "WAM.NET 介護保険最新情報",
+   "error": "RuntimeError('页面不可达')"
   }
- ],
- "errors": []
+ ]
 }
