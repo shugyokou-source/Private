@@ -1,14 +1,9 @@
 {
- "generated_at": "2026-12-20T10:46:22.996062+09:00",
+ "generated_at": "2026-12-21T10:56:56.440972+09:00",
  "years": 10,
  "mode": "increment",
  "total_archived": 1215,
  "new_count": 0,
  "new_items": [],
- "errors": [
-  {
-   "source": "WAM.NET 介護保険最新情報",
-   "error": "RuntimeError('页面不可达')"
-  }
- ]
+ "errors": []
 }
