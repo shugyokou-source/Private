@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-21T10:56:56.440972+09:00",
+ "generated_at": "2026-12-22T12:46:12.542160+09:00",
  "years": 10,
  "mode": "increment",
- "total_archived": 1215,
- "new_count": 0,
- "new_items": [],
+ "total_archived": 1217,
+ "new_count": 2,
+ "new_items": [
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報vol.1561（「全国ブロック別令和８年度介護サービス相談員派遣等事業説明会開催のご案内」）",
+   "org": "厚生労働省老健局高齢者支援課事務連絡",
+   "doc_no": "1561",
+   "date": "2026-12-21",
+   "url": "https://www.mhlw.go.jp/content/001783081.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001783081.pdf",
+   "tags": [],
+   "id": "9d1c296dba87deba",
+   "alt_urls": [
+    "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1222090441345/ksvol.1561.pdf"
+   ],
+   "first_seen": "2026-12-22T12:46:12.542160+09:00",
+   "title_zh": "介护保险最新信息Vol.1561（“全国分区域令和8年度介护服务咨询员派遣等事业说明会召开通知”）",
+   "summary_zh": "厚生劳动省老健局通知各都道府县等，按全国区域召开令和8年度介护服务咨询员派遣等事业说明会，面向承担该事业的自治体及咨询员派遣机构。",
+   "importance": 2
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内）",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-12-04",
+   "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
+   "pdf": null,
+   "tags": [],
+   "id": "dbac4b4cbfed1bbe",
+   "first_seen": "2026-12-22T12:46:12.542160+09:00",
+   "title_zh": "将举办“第1次老年人活跃促进与年龄区分等相关项目组”会议（会议通知）",
+   "summary_zh": "厚生劳动省召开首次项目组会议，讨论促进老年人活跃参与及年龄区分等相关议题，属会议通知，不直接改变现行制度。",
+   "importance": 1
+  }
+ ],
  "errors": []
 }

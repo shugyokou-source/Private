@@ -1,0 +1,39 @@
+{
+ "generated_at": "2026-12-22T12:46:12.542160+09:00",
+ "years": 10,
+ "mode": "increment",
+ "total_archived": 1217,
+ "new_count": 2,
+ "new_items": [
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報vol.1561（「全国ブロック別令和８年度介護サービス相談員派遣等事業説明会開催のご案内」）",
+   "org": "厚生労働省老健局高齢者支援課事務連絡",
+   "doc_no": "1561",
+   "date": "2026-12-21",
+   "url": "https://www.mhlw.go.jp/content/001783081.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001783081.pdf",
+   "tags": [],
+   "id": "9d1c296dba87deba",
+   "alt_urls": [
+    "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1222090441345/ksvol.1561.pdf"
+   ],
+   "first_seen": "2026-12-22T12:46:12.542160+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内）",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-12-04",
+   "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
+   "pdf": null,
+   "tags": [],
+   "id": "dbac4b4cbfed1bbe",
+   "first_seen": "2026-12-22T12:46:12.542160+09:00"
+  }
+ ],
+ "errors": []
+}
