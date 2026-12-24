@@ -1,0 +1,91 @@
+{
+ "generated_at": "2026-12-24T12:06:17.294145+09:00",
+ "years": 10,
+ "mode": "increment",
+ "total_archived": 1222,
+ "new_count": 5,
+ "new_items": [
+  {
+   "source": "WAM.NET 介護保険最新情報",
+   "source_id": "wam_ksvol",
+   "title": "介護保険最新情報Vol.1563 「介護職員等処遇改善加算等 厚生労働省相談窓口」の電話番号の変更について",
+   "org": null,
+   "doc_no": "1563",
+   "date": "2026-12-23",
+   "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1224092211494/ksvol.1563.pdf",
+   "pdf": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1224092211494/ksvol.1563.pdf",
+   "tags": [
+    "介護報酬",
+    "介護人材"
+   ],
+   "id": "1b3d83a6bbca3c0f",
+   "alt_urls": [],
+   "first_seen": "2026-12-24T12:06:17.294145+09:00"
+  },
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報vol.1562（介護保険の国庫負担金の算定等に関する政令の一部を改正する政令の公布について（通知））",
+   "org": "厚生労働省老健局長通知",
+   "doc_no": "1562",
+   "date": "2026-12-23",
+   "url": "https://www.mhlw.go.jp/content/001785266.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001785266.pdf",
+   "tags": [
+    "制度改正"
+   ],
+   "id": "ccc3a920f782f845",
+   "alt_urls": [
+    "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1224092112588/ksvol.1562.pdf"
+   ],
+   "first_seen": "2026-12-24T12:06:17.294145+09:00"
+  },
+  {
+   "source": "厚生労働省 介護保険最新情報",
+   "source_id": "mhlw_latestinfo",
+   "title": "介護保険最新情報vol.1528（保険薬局及び保険薬剤師療養担当規則第２条の３の２第２項に規定する経済上の利益の提供による誘引の禁止について）",
+   "org": "厚生労働省老健局高齢者支援課、認知症施策・地域介護推進課、老人保健課事務連絡",
+   "doc_no": "1528",
+   "date": "2026-07-23",
+   "url": "https://www.mhlw.go.jp/content/001785260.pdf",
+   "pdf": "https://www.mhlw.go.jp/content/001785260.pdf",
+   "tags": [],
+   "id": "83075813470ced97",
+   "alt_urls": [
+    "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/0730092238927/ksvol.1528.pdf"
+   ],
+   "first_seen": "2026-12-24T12:06:17.294145+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "介護給付費等実態統計月報（令和８（2026）年９月審査分） NEW",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-12-23",
+   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/09.html",
+   "pdf": null,
+   "tags": [
+    "给付费/统计"
+   ],
+   "id": "b19a40a18a5d20a1",
+   "first_seen": "2026-12-24T12:06:17.294145+09:00"
+  },
+  {
+   "source": "厚生労働省 報道発表資料",
+   "source_id": "mhlw_houdou",
+   "title": "介護給付費等実態統計月報（令和８（2026）年８月審査分）",
+   "org": "厚生労働省",
+   "doc_no": null,
+   "date": "2026-12-08",
+   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/08.html",
+   "pdf": null,
+   "tags": [
+    "给付费/统计"
+   ],
+   "id": "eba5ed6e5a5e1bbb",
+   "first_seen": "2026-12-24T12:06:17.294145+09:00"
+  }
+ ],
+ "errors": []
+}
