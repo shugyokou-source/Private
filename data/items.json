@@ -2,6 +2,48 @@
  {
   "source": "WAM.NET 介護保険最新情報",
   "source_id": "wam_ksvol",
+  "title": "介護保険最新情報Vol.1564 第10期計画期間に向けた第１号保険料に関する検討について（見直し内容及び諸係数）",
+  "org": null,
+  "doc_no": "1564",
+  "date": "2026-12-24",
+  "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1225090102498/ksvol.1564.pdf",
+  "pdf": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1225090102498/ksvol.1564.pdf",
+  "tags": [],
+  "id": "be81db0530bd42d3",
+  "alt_urls": [],
+  "first_seen": "2026-12-25T11:57:31.125859+09:00"
+ },
+ {
+  "source": "厚生労働省 報道発表資料",
+  "source_id": "mhlw_houdou",
+  "title": "令和８年度地域医療介護総合確保基金（医療分）の第２回内示について NEW",
+  "org": "厚生労働省",
+  "doc_no": null,
+  "date": "2026-12-24",
+  "url": "https://www.mhlw.go.jp/stf/newpage_78309.html",
+  "pdf": null,
+  "tags": [],
+  "id": "6be80f7602fe20dc",
+  "first_seen": "2026-12-25T11:57:31.125859+09:00"
+ },
+ {
+  "source": "厚生労働省 報道発表資料",
+  "source_id": "mhlw_houdou",
+  "title": "介護報酬・障害福祉報酬改定について NEW",
+  "org": "厚生労働省",
+  "doc_no": null,
+  "date": "2026-12-24",
+  "url": "https://www.mhlw.go.jp/stf/newpage_78346.html",
+  "pdf": null,
+  "tags": [
+   "介護報酬"
+  ],
+  "id": "8d716bc009cb2ec9",
+  "first_seen": "2026-12-25T11:57:31.125859+09:00"
+ },
+ {
+  "source": "WAM.NET 介護保険最新情報",
+  "source_id": "wam_ksvol",
   "title": "介護保険最新情報Vol.1563 「介護職員等処遇改善加算等 厚生労働省相談窓口」の電話番号の変更について",
   "org": null,
   "doc_no": "1563",
