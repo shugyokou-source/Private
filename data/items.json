@@ -1,5 +1,52 @@
 [
  {
+  "source": "厚生労働省 介護保険最新情報",
+  "source_id": "mhlw_latestinfo",
+  "title": "介護保険最新情報Vol.1565（地域支援事業の令和９年度当初予算案について）",
+  "org": "厚生労働省老健局認知症施策・地域介護推進課事務連絡",
+  "doc_no": "1565",
+  "date": "2026-12-25",
+  "url": "https://www.mhlw.go.jp/content/001786576.pdf",
+  "pdf": "https://www.mhlw.go.jp/content/001786576.pdf",
+  "tags": [
+   "地域支援事業",
+   "预算/税制"
+  ],
+  "id": "5b8e52505c49261b",
+  "alt_urls": [],
+  "first_seen": "2026-12-26T11:51:50.340556+09:00"
+ },
+ {
+  "source": "厚生労働省 報道発表資料",
+  "source_id": "mhlw_houdou",
+  "title": "介護職員数の推移の更新（令和７年分）について NEW",
+  "org": "厚生労働省",
+  "doc_no": null,
+  "date": "2026-12-25",
+  "url": "https://www.mhlw.go.jp/stf/newpage_78204.html",
+  "pdf": null,
+  "tags": [
+   "介護人材"
+  ],
+  "id": "934d882200b88ec9",
+  "first_seen": "2026-12-26T11:51:50.340556+09:00"
+ },
+ {
+  "source": "厚生労働省 報道発表資料",
+  "source_id": "mhlw_houdou",
+  "title": "令和７（2025）年介護サービス施設・事業所調査の概況 NEW",
+  "org": "厚生労働省",
+  "doc_no": null,
+  "date": "2026-12-25",
+  "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/service25/index.html",
+  "pdf": null,
+  "tags": [
+   "给付费/统计"
+  ],
+  "id": "24a8805134b2a45f",
+  "first_seen": "2026-12-26T11:51:50.340556+09:00"
+ },
+ {
   "source": "WAM.NET 介護保険最新情報",
   "source_id": "wam_ksvol",
   "title": "介護保険最新情報Vol.1564 第10期計画期間に向けた第１号保険料に関する検討について（見直し内容及び諸係数）",
