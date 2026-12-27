@@ -1,66 +1,9 @@
 {
- "generated_at": "2026-12-26T11:51:50.340556+09:00",
+ "generated_at": "2026-12-27T11:23:51.576923+09:00",
  "years": 10,
  "mode": "increment",
  "total_archived": 1228,
- "new_count": 3,
- "new_items": [
-  {
-   "source": "厚生労働省 介護保険最新情報",
-   "source_id": "mhlw_latestinfo",
-   "title": "介護保険最新情報Vol.1565（地域支援事業の令和９年度当初予算案について）",
-   "org": "厚生労働省老健局認知症施策・地域介護推進課事務連絡",
-   "doc_no": "1565",
-   "date": "2026-12-25",
-   "url": "https://www.mhlw.go.jp/content/001786576.pdf",
-   "pdf": "https://www.mhlw.go.jp/content/001786576.pdf",
-   "tags": [
-    "地域支援事業",
-    "预算/税制"
-   ],
-   "id": "5b8e52505c49261b",
-   "alt_urls": [],
-   "first_seen": "2026-12-26T11:51:50.340556+09:00",
-   "title_zh": "介护保险最新信息Vol.1565（关于地区支援事业令和9年度初始预算案）",
-   "summary_zh": "厚生劳动省老健局向各都道府县等通报地区支援事业令和9年度初始预算案的内容，供地方在编制预算和安排事业时参照。",
-   "importance": 3
-  },
-  {
-   "source": "厚生労働省 報道発表資料",
-   "source_id": "mhlw_houdou",
-   "title": "介護職員数の推移の更新（令和７年分）について NEW",
-   "org": "厚生労働省",
-   "doc_no": null,
-   "date": "2026-12-25",
-   "url": "https://www.mhlw.go.jp/stf/newpage_78204.html",
-   "pdf": null,
-   "tags": [
-    "介護人材"
-   ],
-   "id": "934d882200b88ec9",
-   "first_seen": "2026-12-26T11:51:50.340556+09:00",
-   "title_zh": "关于更新介护职员人数变化情况（令和7年数据）的通知 NEW",
-   "summary_zh": "厚生劳动省更新并公布令和7年介护职员人数变化统计数据，供各地及介护服务提供方掌握人员配置与供需状况。",
-   "importance": 2
-  },
-  {
-   "source": "厚生労働省 報道発表資料",
-   "source_id": "mhlw_houdou",
-   "title": "令和７（2025）年介護サービス施設・事業所調査の概況 NEW",
-   "org": "厚生労働省",
-   "doc_no": null,
-   "date": "2026-12-25",
-   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/service25/index.html",
-   "pdf": null,
-   "tags": [
-    "给付费/统计"
-   ],
-   "id": "24a8805134b2a45f",
-   "first_seen": "2026-12-26T11:51:50.340556+09:00",
-   "title_zh": "令和7（2025）年介护服务设施・事业所调查概况 NEW",
-   "summary_zh": "公布2025年度介护服务设施与事业所调查的全国统计结果，涵盖设施数量、定员、利用人数及职员状况，供政策制定与介护报酬讨论参考。",
-   "importance": 3
-  }
- ],
+ "new_count": 0,
+ "new_items": [],
  "errors": []
 }
