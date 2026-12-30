@@ -1,50 +1,9 @@
 {
- "generated_at": "2026-12-29T13:36:21.384647+09:00",
+ "generated_at": "2026-12-30T12:24:11.433871+09:00",
  "years": 10,
  "mode": "increment",
  "total_archived": 1230,
- "new_count": 2,
- "new_items": [
-  {
-   "source": "厚生労働省 介護保険最新情報",
-   "source_id": "mhlw_latestinfo",
-   "title": "介護保険最新情報vol.1555（「令和９年４月貸与分から適用予定の福祉用具の貸与価格の上限及び全国平均貸与価格の公表について（暫定版）」）",
-   "org": "厚生労働省老健局高齢者支援課事務連絡",
-   "doc_no": "1555",
-   "date": "2026-12-01",
-   "url": "https://www.mhlw.go.jp/content/001786830.pdf",
-   "pdf": "https://www.mhlw.go.jp/content/001786830.pdf",
-   "tags": [
-    "福祉用具/住宅改修"
-   ],
-   "id": "65dbae9c59b114b1",
-   "alt_urls": [
-    "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1202100956772/ksvol.1555.pdf"
-   ],
-   "first_seen": "2026-12-29T13:36:21.384647+09:00",
-   "title_zh": "介护保险最新情报Vol.1555（关于预计自令和9年4月贷与部分起适用的福祉用具贷与价格上限及全国平均贷与价格的公布（暂定版））",
-   "summary_zh": "厚生劳动省公布自令和9年4月起适用的福祉用具贷与价格上限及全国平均贷与价格暂定版，供相关机构提前准备。",
-   "importance": 4
-  },
-  {
-   "source": "厚生労働省 介護保険最新情報",
-   "source_id": "mhlw_latestinfo",
-   "title": "介護保険最新情報vol.1566（令和９年４月貸与分から適用予定の福祉用具の貸与価格の上限及び全国平均貸与価格の公表について）",
-   "org": "厚生労働省老健局高齢者支援課事務連絡",
-   "doc_no": "1566",
-   "date": "2026-12-28",
-   "url": "https://www.mhlw.go.jp/content/001786776.pdf",
-   "pdf": "https://www.mhlw.go.jp/content/001786776.pdf",
-   "tags": [
-    "福祉用具/住宅改修"
-   ],
-   "id": "9e9df365f9e02f49",
-   "alt_urls": [],
-   "first_seen": "2026-12-29T13:36:21.384647+09:00",
-   "title_zh": "介护保险最新信息Vol.1566（关于公布预定自令和9年4月贷与部分起适用的福祉用具贷与价格上限及全国平均贷与价格）",
-   "summary_zh": "厚生劳动省公布自令和9年4月起适用的福祉用具贷与价格上限和全国平均贷与价格，供介护保险福祉用具贷与业务相关方参照。",
-   "importance": 3
-  }
- ],
+ "new_count": 0,
+ "new_items": [],
  "errors": []
 }
